@@ -53,7 +53,31 @@ customer = {
     "EstimatedSalary": 101348.88,
 }
 print(predict_customer_churn(customer))
+```
 
+---
+
+## Visual Results
+
+### Out-of-Fold CV Threshold Tuning
+![Threshold Tuning](reports/figures/threshold_tuning.png)
+
+### Exploratory Data Analysis
+![EDA Overview](reports/figures/eda_overview.png)
+
+### Confusion Matrix (Cut-off 0.15)
+![Confusion Matrix](reports/figures/confusion_matrix.png)
+
+### ROC & Precision-Recall Curves
+![ROC and PR Curves](reports/figures/roc_pr_curves.png)
+
+### Permutation Feature Importances
+![Feature Importances](reports/figures/feature_importance.png)
+
+---
+
+## Repository Structure
+```text
 bank-customer-churn-prediction/
 ├── data/
 │   └── Churn_Modelling.csv              # Synthetic dataset following Kaggle bank-churn schema (10,000 rows)
@@ -82,3 +106,4 @@ bank-customer-churn-prediction/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+```
